@@ -1,1 +1,1 @@
-Welcome to the Home-Assistant-liense-plate-recognizer wiki!
+You can find specific info in each wiki section!
