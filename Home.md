@@ -18,7 +18,7 @@ In his wiki, I added some alternatives tochange some parts of this project to re
 
 In his wiki, I added some tools useful to troubleshoot some typical problem you can encounter in this type of project.
 
-The technology goes by several names: 
+This type of technology goes by several names: 
 - License Plate Recognition (LPR), 
 - Automatic Number Plate Recognition ([ANPR](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition)), 
 - Automated License Plate Readers (ALPR), 
