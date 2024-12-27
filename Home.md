@@ -30,5 +30,12 @@ This is a schema how the system have to work in any way (system-indipendent):
 
 ![image](https://github.com/user-attachments/assets/af30444e-62bb-4fd2-9cb6-ff2c916be1a8)
 
-
+In this project we will have this application flow/automations:
+0. car arrive and camera see the motion/license plate
+1. Camera motion detection coming from the camera: binary_sensor.camera_gate_motion_datection
+2. this trigger HA automation to send image to HA process image_processing
+3. HA process image_processing take a webcam snapshot and send it to platerecognizer image_processing.scan for processing to Plate Recognizer Cloud Service
+4. if license plate found, event triggered in platerecognizer.vehicle_detected with the related license plate
+5. this trigger HA automation to report result in license plate sensor
+6. if license plate match license plate sensors sensor.plate_xxx HA automation open gate
 
